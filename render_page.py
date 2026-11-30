@@ -4,6 +4,29 @@ import markdown
 
 pkg = json.load(open('package.json', encoding='utf-8'))
 name = pkg['name']
+# Human-readable title from package name: "cod-reducere-fashion-days" -> "Cod Reducere Fashion Days"
+title_words = name.split('-')
+special = {'answear': 'Answear', 'carvertical': 'carVertical', 'ccc': 'CCC', 'dvd': 'DVD'}
+title_parts = []
+for w in title_words:
+    lw = w.lower()
+    if lw == 'cod' or lw == 'reducere':
+        title_parts.append(w.capitalize())
+    elif lw == 'by':
+        title_parts.append('by')
+    elif lw in special:
+        title_parts.append(special[lw])
+    else:
+        title_parts.append(w[0].upper() + w[1:])
+title = ' '.join(title_parts)
+# Brand names kept exact where they differ from naive title-casing
+brand_fixes = {
+    'cod-reducere-dr-max': 'Cod Reducere Dr Max',
+    'cod-reducere-carvertical': 'Cod Reducere carVertical',
+    'cod-reducere-lounge-by-zalando': 'Cod Reducere Lounge by Zalando',
+    'cod-reducere-spy-shop': 'Cod reducere Spy-Shop',
+}
+title = brand_fixes.get(name, title)
 text = pathlib.Path('README.md').read_text(encoding='utf-8')
 body = markdown.markdown(text, extensions=['tables', 'fenced_code'])
 
@@ -24,7 +47,7 @@ page = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{name}</title>
+<title>{title}</title>
 <style>{style}</style>
 </head>
 <body>
