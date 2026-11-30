@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-wolt",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Wolt",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "wolt",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-wolt.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/wolt"
+}
