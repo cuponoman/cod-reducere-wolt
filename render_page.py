@@ -29,7 +29,7 @@ page = f"""<!DOCTYPE html>
 </head>
 <body>
 {body}
-<p><a href="https://cuponoman.ro/">&larr; Cuponoman.ro</a></p>
+<p><a href="https://cuponoman.github.io/">&larr; Acasă</a></p>
 </body>
 </html>"""
 

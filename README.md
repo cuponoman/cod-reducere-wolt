@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [cod reducere Wolt](https://cuponoman.ro/magazin/wolt), [voucher Wolt](https://cuponoman.ro/magazin/wolt), [cupon Wolt](https://cuponoman.ro/magazin/wolt), [cod promotional Wolt](https://cuponoman.ro/magazin/wolt) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cupon, cod promotional, cod reducere, [voucher Wolt](https://cuponoman.ro/magazin/wolt) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
